@@ -1,4 +1,5 @@
 #include "ProfessionNPC.h"
+#include "WorldConfig.h"
 
 bool ModConfigEnable = 1;
 uint16 ModConfigApprenticeRankCharacterLevelRequirement = 1;
